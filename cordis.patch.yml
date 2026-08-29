@@ -1,0 +1,6 @@
+# dsh bundle patch: inserts this plugin into a profile's layer stack.
+# The row id must be unique in the composed tree; the name is the npm
+# package name so Node's module resolution finds the installed code.
+- insert:
+    - id: asc
+      name: 'dsh-asc'

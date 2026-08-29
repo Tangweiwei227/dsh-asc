@@ -14,6 +14,9 @@
 ```sh
 # 本地 checkout（与 dsh-unit-converter 同款链接方式）
 dsh plugin --profile web add ./dsh-asc
+
+# 从 GitHub
+dsh plugin --profile web add github:Tangweiwei227/dsh-asc
 ```
 
 安装后重启 `dsh web`（或对应 profile）。
